@@ -601,3 +601,7 @@ your-project/
 ├── order.sql          # SQL queries for Order model
 └── *_gen.go           # Generated files (do not edit)
 ```
+
+## License
+
+[Apache License 2.0](LICENSE.md)
